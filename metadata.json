@@ -1,0 +1,6 @@
+{
+  "name": "GoJourney AI",
+  "description": "An AI-powered smart travel planner that helps you create curated, budget-friendly itineraries effortlessly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

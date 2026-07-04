@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Beautiful Paper Airplane representing AI Smart Travel, centered in the 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,54 L84,24 L69,84 L54,61.5 L24,54 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M84,24 L54,61.5 L54,84 L61.5,69 L84,24 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,61.5 L69,84 L84,24 L54,61.5 Z" />
+</vector>
